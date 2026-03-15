@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сокіл дичина — Делікатеси з дичини</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial;background:#0f0f0f;color:#eee}
+header{position:sticky;top:0;background:#111;padding:18px 40px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #222}
+.logo{font-family:'Playfair Display',serif;font-size:26px;letter-spacing:1px}
+nav a{color:#ddd;margin-left:25px;text-decoration:none;font-size:14px}
+.hero{height:70vh;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1604908554161-5c6c8bda4f88?q=80&w=1600');background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+.hero h1{font-family:'Playfair Display';font-size:52px;margin:0}
+.hero p{opacity:.8;margin-top:10px}
+.hero button{margin-top:25px;padding:14px 28px;border:none;background:#b3392b;color:#fff;font-size:15px;border-radius:8px;cursor:pointer}
+.section{max-width:1200px;margin:auto;padding:70px 25px}
+.section h2{font-family:'Playfair Display';font-size:36px;margin-bottom:30px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+.card{background:#151515;border-radius:14px;padding:22px;border:1px solid #222;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:#333}
+.card img{width:100%;border-radius:10px;margin-bottom:15px}
+.card h3{margin:0 0 10px 0}
+.price{font-size:18px;margin-bottom:10px;color:#f0b36c}
+.card button{padding:10px 16px;border:none;background:#b3392b;border-radius:8px;color:#fff;cursor:pointer}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about img{width:100%;border-radius:14px}
+.contact{background:#141414;text-align:center;border-top:1px solid #222}
+.contact p{opacity:.8}
+footer{text-align:center;padding:25px;font-size:14px;background:#0b0b0b;border-top:1px solid #222}
+@media(max-width:800px){
+.about{grid-template-columns:1fr}
+.hero h1{font-size:38px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Сокіл дичина</div>
+<nav>
+<a href="#products">Продукція</a>
+<a href="#about">Про бренд</a>
+<a href="#contact">Контакти</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Сиров'ялена та в'ялена дичина</h1>
+<p>Натуральні делікатеси з дикого м'яса</p>
+<button onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">Дивитись продукцію</button>
+</div>
+</section>
+
+<section class="section" id="products">
+<h2>Наша продукція</h2>
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603048297172-c92544798d5a?q=80&w=800">
+<h3>Сиров'ялена ковбаса з оленини</h3>
+<div class="price">11111 грн</div>
+<button>Замовити</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1603048719531-8fbd7d4e5a40?q=80&w=800">
+<h3>В'ялений кабан</h3>
+<div class="price">11111 грн</div>
+<button>Замовити</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1615937722923-67f6deaf2cc9?q=80&w=800">
+<h3>В'ялена косуля</h3>
+<div class="price">11111 грн</div>
+<button>Замовити</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1558030006-450675393462?q=80&w=800">
+<h3>Jerky з дичини</h3>
+<div class="price">111111 грн</div>
+<button>Замовити</button>
+</div>
+
+</div>
+</section>
+
+<section class="section about" id="about">
+<div>
+<h2>Наш бренд</h2>
+<p>Сокіл дичина — це авторський бренд делікатесів з дикого м'яса. Ми виготовляємо сиров'ялену та в'ялену продукцію за традиційними технологіями сушіння.</p>
+<p>М'ясо дичини має насичений смак, натуральний склад та високу поживну цінність. У виробництві використовуються тільки натуральні спеції без підсилювачів смаку.</p>
+</div>
+<img src="https://images.unsplash.com/photo-1558036117-15d82a90b9b1?q=80&w=1000">
+</section>
+
+<section class="section contact" id="contact">
+<h2>Замовлення</h2>
+<p>Напишіть нам у Telegram або Viber для оформлення замовлення.</p>
+<p><strong>Телефон:</strong> +380 XX XXX XX XX</p>
+<p>Шукайте нас також у Instagram.</p>
+<p><strong>https://www.instagram.com/111111111</p>
+</section>
+
+<footer>
+© 2026 Сокіл дичина — Бренд делікатесів з дичини
+</footer>
+
+</body>
+</html>
